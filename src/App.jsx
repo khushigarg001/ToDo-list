@@ -21,7 +21,7 @@ function App() {
   }
 
   const toggleComplete = (id) => {
-    setTodos((prev) => prev.map((todo) => todo.id ===id ? {...todo, completed: !todo.completed} : "todo"))
+    setTodos((prev) => prev.map((prevTodo) => prevTodo.id ===id ? {...prevTodo, completed: !prevTodo.completed} : prevTodo))
   }
 
   useEffect(() => {
